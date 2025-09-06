@@ -1,0 +1,1 @@
+UnPinked is your weapon against the Pink Tax. It reveals when women’s products cost more than their male or gender-neutral equivalents, shows you the real savings, and helps you shop smarter. With AI-powered matches, price comparisons, and real-time alerts, UnPinked isn’t just an app it’s a movement for fairness at the checkout.
